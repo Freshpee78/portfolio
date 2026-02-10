@@ -1,0 +1,132 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+.projects-section {
+  background: #0b0c10;
+  padding: 100px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.projects-section h2 {
+  font-size: 3rem;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #c5c6c7;
+  margin-bottom: 40px;
+}
+
+/* FILTER BUTTONS */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 60px;
+}
+
+.filter-btn {
+  background: #1f2833;
+  color: #c5c6c7;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: linear-gradient(90deg, #7c3aed, #9333ea);
+  color: #fff;
+}
+
+/* GRID */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* CARD */
+.project-card {
+  background: linear-gradient(145deg, #111827, #0b0c10);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+.project-image img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.project-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  color: #c5c6c7;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+/* TAGS */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tags span {
+  background: #1f2933;
+  color: #9ca3af;
+  font-size: 0.75rem;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* BUTTONS */
+.actions {
+  display: flex;
+  gap: 15px;
+}
+
+.details-btn {
+  background: linear-gradient(90deg, #7c3aed, #9333ea);
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+.preview-btn {
+  background: #1f2933;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .projects-section h2 {
+    font-size: 2.2rem;
+  }
+}

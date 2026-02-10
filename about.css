@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0e1322, #050814);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about {
+  max-width: 800px;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #a9a9a9;
+  margin-bottom: 40px;
+}
+
+.about-text p {
+  color: #cfd3da;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin-bottom: 25px;
+}
+
+.highlight {
+  color: #ff9f1c;
+  font-weight: 600;
+}
+
+strong {
+  color: #ffffff;
+}
+
+.last-line {
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.buttons {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  font-size: 1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  border: none;
+}
+
+/* Outline button */
+.btn-outline {
+  background: transparent;
+  border: 2px solid #ff9f1c;
+  color: #ff9f1c;
+}
+
+/* Filled button */
+.btn-fill {
+  background: #ff9f1c;
+  color: #000;
+  font-weight: 600;
+}
+
+/* Hover */
+button:hover {
+  opacity: 0.9;
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+  .about h1 {
+    font-size: 2.4rem;
+  }
+
+  .about-text p {
+    font-size: 0.95rem;
+  }
+}
